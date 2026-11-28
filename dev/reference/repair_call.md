@@ -58,7 +58,7 @@ repair_call(fitted_model, mtcars)$fit$call
 #> 
 #> $formula
 #> mpg ~ .
-#> <environment: 0x5b291063f140>
+#> <environment: 0x60cf4f85c538>
 #> 
 #> $data
 #> mtcars
